@@ -1,0 +1,153 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/tabela_periodica_elementos_v2.schema.json",
+  "title": "TabelaPeriodicaElementosPTBRV2",
+  "type": "object",
+  "required": [
+    "metadata",
+    "elementos"
+  ],
+  "properties": {
+    "metadata": {
+      "type": "object"
+    },
+    "elementos": {
+      "type": "array",
+      "minItems": 118,
+      "maxItems": 118,
+      "items": {
+        "type": "object",
+        "required": [
+          "numero_atomico",
+          "simbolo",
+          "nome",
+          "massa_atomica_aproximada",
+          "grupo_iupac",
+          "grupo_nome",
+          "familia",
+          "periodo",
+          "bloco",
+          "categoria",
+          "estado_ambiente",
+          "radioativo",
+          "sintetico",
+          "propriedades",
+          "estrutura_atomica",
+          "descoberta",
+          "aplicacoes",
+          "curiosidades",
+          "curiosidade_curta",
+          "posicao_tabela",
+          "qualidade_dados"
+        ],
+        "properties": {
+          "numero_atomico": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 118
+          },
+          "simbolo": {
+            "type": "string"
+          },
+          "nome": {
+            "type": "object",
+            "required": [
+              "pt_BR",
+              "en"
+            ],
+            "properties": {
+              "pt_BR": {
+                "type": "string"
+              },
+              "en": {
+                "type": "string"
+              }
+            }
+          },
+          "massa_atomica_aproximada": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "grupo_iupac": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1,
+            "maximum": 18
+          },
+          "grupo_nome": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "familia": {
+            "type": "string"
+          },
+          "periodo": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 7
+          },
+          "bloco": {
+            "type": "string",
+            "enum": [
+              "s",
+              "p",
+              "d",
+              "f"
+            ]
+          },
+          "categoria": {
+            "type": "string"
+          },
+          "estado_ambiente": {
+            "type": "string"
+          },
+          "radioativo": {
+            "type": "boolean"
+          },
+          "sintetico": {
+            "type": "boolean"
+          },
+          "propriedades": {
+            "type": "object"
+          },
+          "estrutura_atomica": {
+            "type": "object"
+          },
+          "descoberta": {
+            "type": "object"
+          },
+          "aplicacoes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "curiosidades": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "curiosidade_curta": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "posicao_tabela": {
+            "type": "object"
+          },
+          "qualidade_dados": {
+            "type": "object"
+          }
+        }
+      }
+    }
+  }
+}
